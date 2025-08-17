@@ -1,0 +1,96 @@
+:root {
+  --primary-color: #4a90e2;
+  --secondary-color: #50e3c2;
+  --accent-color: #f5a623;
+  --text-color: #333;
+  --background-color: #fff;
+}
+
+body,
+html {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: monospace;
+  background-color: var(--background-color);
+  color: var(--text-color);
+  justify-content: center;
+  align-items: center;
+}
+nav {
+  padding: 1rem;
+  text-align: center;
+}
+nav a {
+  color: var(--primary-color);
+  text-decoration: none;
+  padding: 8px;
+}
+nav li {
+  list-style: none;
+  display: inline;
+  font-size: 1.2rem;
+}
+
+nav a:hover {
+  color: var(--secondary-color);
+  text-decoration: underline;
+}
+header {
+  text-align: center;
+  padding: 2rem 0;
+  color: var(--primary-color);
+  font-size: 40px;
+}
+footer {
+  text-align: center;
+  padding: 1rem 0;
+  background-color: var(--secondary-color);
+  color: var(--background-color);
+}
+.productos {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1.5rem;
+  padding: 2rem;
+  margin: 1rem auto;
+  max-width: 1200px; /* puedes ampliarlo si quieres más espacio */
+}
+.producto h3 {
+  color: var(--primary-color);
+}
+.producto {
+  background-color: #f8f8f8 !important;
+  border-radius: 8px;
+  padding: 1rem;
+  background-color: var(--background-color);
+  transition: all 0.3s ease;
+}
+@media (max-width: 600px) {
+  .productos {
+    grid-template-columns: 1fr;
+  }
+  .img-producto {
+    width: 100px;
+  }
+  nav a {
+    font-size: 17px;
+  }
+}
+.img-producto {
+  width: 250px;
+}
+
+.producto:hover {
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  transition: 0.3s;
+  transform: scale(1.05);
+}
+h2 {
+  color: var(--primary-color);
+  margin-bottom: 1rem;
+}
+p {
+  line-height: 1.6;
+  margin-bottom: 1rem;
+}
