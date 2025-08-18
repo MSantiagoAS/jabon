@@ -6,7 +6,7 @@
   --background-color: #fff;
 }
 *{
-  text-aling: center;
+  text-align: center;
 }
 body,
 html {
@@ -96,4 +96,5 @@ p {
   line-height: 1.6;
   margin-bottom: 1rem;
 }
+
 
